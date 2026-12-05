@@ -1,0 +1,2 @@
+# BRAVELY-SECOND-Archipelago
+An APWorld for BRAVELY SECOND: END LAYER
