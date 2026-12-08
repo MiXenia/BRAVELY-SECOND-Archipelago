@@ -1163,8 +1163,8 @@ LOCATION_NAME_TO_ID = {
     "TW 24 1082"                   : 1082,
     "TW 24 1083"                   : 1083,
     "TW 24 1084"                   : 1084,
-    "TW 24 1085"                   : 1085,
-    "TW 24 1086"                   : 1086,
+    "Geneolgia Manor - Bedside"                  : 1085,
+    "Geneolgia Manor - Yew's Stash"              : 1086,
     "TW 24 1087"                   : 1087,
     "TW 24 1088"                   : 1088,
     "TW 25 1089"                   : 1089,
@@ -1318,7 +1318,7 @@ class EndLayer(World):
 
         menu.connect(geneolgia_manor,"Vale, young knight!")
 
-        geneolgia_manor.add_locations_by_ids(["TW 24 1085","TW 24 1086","Hunt for Hidden Items!"], BraveLocation)
+        geneolgia_manor.add_locations_by_ids(["Geneolgia Manor - Bedside","Geneolgia Manor - Yew's Stash","Hunt for Hidden Items!"], BraveLocation)
 
 
     def create_item(self, name: str) -> BraveItem:
